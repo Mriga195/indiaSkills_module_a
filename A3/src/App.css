@@ -1,0 +1,42 @@
+.img {
+    height: 50vh;
+    width: 0vw;
+
+
+}
+
+@keyframes change1 {
+    from {
+        width: 50vw;
+    }
+
+    to {
+        width: 0vw;
+    }
+}
+
+@keyframes change2 {
+    from {
+        width: 0vw;
+    }
+
+    to {
+        width: 50vw;
+    }
+}
+
+.img0 {
+    animation: change1 3s linear 0s infinite;
+}
+
+.img1 {
+    animation: change2 3s linear 0s infinite;
+}
+
+.img0 {
+    animation: change1 3s linear 3s infinite;
+}
+
+.img1 {
+    animation: change2 3s linear 6s infinite;
+}
